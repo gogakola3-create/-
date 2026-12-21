@@ -90,8 +90,8 @@ public class WatcherEntity extends Monster {
         sp.connection.send(new ClientboundSetTitleTextPacket(Component.literal("§4§lОН ЗДЕСЬ")));
         sp.connection.send(new ClientboundSetSubtitleTextPacket(Component.literal("§7не оборачивайся")));
 
-        sp.playNotifySound(SoundEvents.GHAST_SCREAM.value(), SoundSource.HOSTILE, 2.0F, 0.5F);
-        sp.playNotifySound(SoundEvents.ENDERMAN_SCREAM.value(), SoundSource.HOSTILE, 2.0F, 0.3F);
+        sp.playNotifySound(SoundEvents.GHAST_SCREAM, SoundSource.HOSTILE, 2.0F, 0.5F);
+        sp.playNotifySound(SoundEvents.ENDERMAN_SCREAM, SoundSource.HOSTILE, 2.0F, 0.3F);
         sp.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 80, 0));
         sp.addEffect(new MobEffectInstance(MobEffects.DARKNESS, 200, 0));
         sp.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 120, 1));
