@@ -32,9 +32,9 @@ public class WatcherEntity extends Monster {
     private static final double SEEN_DOT = 0.7D;
 
     private static final SoundEvent[] SCARY = {
-            SoundEvents.AMBIENT_CAVE, SoundEvents.ENDERMAN_STARE, SoundEvents.GHAST_MOAN,
-            SoundEvents.SOUL_ESCAPE, SoundEvents.PHANTOM_AMBIENT, SoundEvents.SKELETON_AMBIENT,
-            SoundEvents.WARDEN_AMBIENT
+            SoundEvents.AMBIENT_CAVE.value(), SoundEvents.ENDERMAN_STARE.value(), SoundEvents.GHAST_AMBIENT,
+            SoundEvents.SOUL_ESCAPE.value(), SoundEvents.PHANTOM_AMBIENT.value(), SoundEvents.SKELETON_AMBIENT.value(),
+            SoundEvents.WARDEN_AMBIENT.value()
     };
 
     private int ambientTimer = 0;
