@@ -2,7 +2,6 @@ name: Build mod
 on:
   push:
   workflow_dispatch:
-
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -11,15 +10,12 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: 17
       - uses: gradle/actions/setup-gradle@v3
         with:
-          gradle-version: '8.1.1'
-      - name: Build Forge mod
-        run: gradle build --no-daemon
-      - name: Upload mod JAR
-        uses: actions/upload-artifact@v4
+          gradle-version: 8.1.1
+      - run: gradle build --no-daemon
+      - uses: actions/upload-artifact@v4
         with:
-          name: watcher-forge-1.20.1
+          name: watcher-jar
           path: build/libs/watcher-1.0.jar
-          if-no-files-found: error

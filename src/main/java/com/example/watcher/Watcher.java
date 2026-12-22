@@ -27,7 +27,7 @@ public class Watcher {
     public static final RegistryObject<EntityType<WatcherEntity>> WATCHER =
             ENTITIES.register("watcher", () -> EntityType.Builder
                     .of(WatcherEntity::new, MobCategory.MONSTER)
-                    .sized(0.6F, 2.9F)
+                    .sized(0.6F, 2.0F)
                     .fireImmune()
                     .build("watcher"));
 
@@ -61,6 +61,7 @@ public class Watcher {
 
         BlockPos pos = level.getHeightmapPos(Heightmap.Types.MOTION_BLOCKING,
                 player.blockPosition().offset(dx, 0, dz));
+
         if (level.getMaxLocalRawBrightness(pos) > 3) return;
 
         WatcherEntity watcher = WATCHER.get().create(level);
